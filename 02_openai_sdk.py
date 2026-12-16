@@ -1,10 +1,8 @@
-"""Call Gemini using the OpenAI SDK."""
-
 import os
 
 from openai import OpenAI
 
-from config import MODEL  # importing config also loads .env
+from config import MODEL 
 
 client = OpenAI(
     api_key=os.getenv("GEMINI_API_KEY"),
